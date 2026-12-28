@@ -141,7 +141,7 @@ export default function Footer() {
                 hr@plrobotics.com
               </a>
               <a
-                href="tel:+917058091580"
+                href="tel:+919130556429"
                 className="flex items-start gap-2 text-[14px] font-medium text-[#6d5f51] hover:text-orange transition-colors duration-300"
               >
                 <svg className="mt-[2px] flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -149,11 +149,11 @@ export default function Footer() {
                 </svg>
                 <span>
                   <span className="block text-[12px] font-semibold uppercase tracking-[1.5px] text-[#9d8d7f]">Customer Support</span>
-                  +91 7058091580
+                  +91 91305 56429
                 </span>
               </a>
               <a
-                href="tel:+919834596021"
+                href="tel:+919130556429"
                 className="flex items-start gap-2 text-[14px] font-medium text-[#6d5f51] hover:text-orange transition-colors duration-300"
               >
                 <svg className="mt-[2px] flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -161,7 +161,7 @@ export default function Footer() {
                 </svg>
                 <span>
                   <span className="block text-[12px] font-semibold uppercase tracking-[1.5px] text-[#9d8d7f]">Queries</span>
-                  +91 98345 96021
+                  +91 91305 56429
                 </span>
               </a>
               <a
